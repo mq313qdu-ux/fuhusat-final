@@ -1,0 +1,10 @@
+{
+  "id": "fuhusat-final",
+  "name": "فاينل الفحوصات",
+  "platformTitle": "منصة QDU للاختبار التفاعلي",
+  "author": "مقتدى الكناني",
+  "contentVersion": "fuhusat-final-1",
+  "enrichmentFiles": [
+    "enrichment.json"
+  ]
+}
