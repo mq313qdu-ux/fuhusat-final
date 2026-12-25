@@ -108,18 +108,6 @@
     "correct": 0
   },
   {
-    "id": "tst-d-q008",
-    "lectureId": "tst-d",
-    "text": "In EEG, the electrical activity of the brain is detected by electrodes placed on the:",
-    "options": [
-      "Scalp",
-      "Chest",
-      "Spinal cord",
-      "Abdomen"
-    ],
-    "correct": 0
-  },
-  {
     "id": "tst-d-q068",
     "lectureId": "tst-d",
     "text": "Which neuroimaging technique is most helpful when investigating sleep disorders?",
@@ -152,18 +140,6 @@
       "X-ray beam",
       "Infrared light",
       "Gamma rays"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "tst-d-q005",
-    "lectureId": "tst-d",
-    "text": "Which neuroimaging technique is used to monitor the brain's oxygen saturation?",
-    "options": [
-      "EEG",
-      "MEG",
-      "NIRS",
-      "PET scan"
     ],
     "correct": 2
   },
@@ -420,18 +396,6 @@
     "correct": 2
   },
   {
-    "id": "tst-d-q026",
-    "lectureId": "tst-d",
-    "text": "Which term describes a lesion darker than normal brain tissue on CT?",
-    "options": [
-      "Hyperdense",
-      "Isodense",
-      "Hypodense",
-      "Radiopaque"
-    ],
-    "correct": 2
-  },
-  {
     "id": "tst-d-q075",
     "lectureId": "tst-d",
     "text": "In CT, a lesion that cannot be distinguished from the surrounding tissues is called:",
@@ -674,10 +638,10 @@
   {
     "id": "tst-d-q037",
     "lectureId": "tst-d",
-    "text": "How is the patient positioned for brain MRI?",
+    "text": "What is the most common patient position used in MRI?",
     "options": [
-      "Prone, feet first",
-      "Supine, head first",
+      "Prone",
+      "Supine",
       "Lateral decubitus",
       "Erect sitting"
     ],
@@ -1176,6 +1140,114 @@
     "correct": 1
   },
   {
+    "id": "tst-x-1-q015",
+    "lectureId": "tst-x-1",
+    "text": "The oldest structural imaging method (developed in 1895), which primarily measures the density of tissues, is:",
+    "options": [
+      "CT",
+      "MRI",
+      "X-ray",
+      "PET"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-1-q007",
+    "lectureId": "tst-x-1",
+    "text": "What is the main difference between MRI and fMRI?",
+    "options": [
+      "MRI uses X-rays while fMRI does not",
+      "fMRI never uses a magnetic field",
+      "MRI shows structure while fMRI measures function",
+      "MRI is used only for the spine"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-1-q016",
+    "lectureId": "tst-x-1",
+    "text": "Which techniques allow investigation of brain structures?",
+    "options": [
+      "EEG and PET",
+      "MEG and PET",
+      "MRI and CT",
+      "fMRI and EEG"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-1-q008",
+    "lectureId": "tst-x-1",
+    "text": "The radioactive tracer used in a PET scan attaches to which substance in the blood?",
+    "options": [
+      "Oxygen",
+      "Glucose",
+      "Calcium",
+      "Iodine"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-1-q009",
+    "lectureId": "tst-x-1",
+    "text": "EEG can detect issues such as:",
+    "options": [
+      "Anxiety",
+      "Epilepsy",
+      "Sleep disruption",
+      "All of the above"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "tst-x-1-q010",
+    "lectureId": "tst-x-1",
+    "text": "Which neuroimaging technique measures the magnetic field produced by neuronal electrical activity?",
+    "options": [
+      "EEG",
+      "MEG",
+      "NIRS",
+      "CT scan"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-1-q017",
+    "lectureId": "tst-x-1",
+    "text": "Which neuroimaging techniques have the best temporal resolution?",
+    "options": [
+      "PET and SPECT",
+      "CT and MRI",
+      "EEG and MEG",
+      "fMRI and PET"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-1-q011",
+    "lectureId": "tst-x-1",
+    "text": "MEG allows doctors to assess:",
+    "options": [
+      "Epilepsy sources",
+      "Motor areas",
+      "Sensory areas",
+      "All of the above"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "tst-x-1-q014",
+    "lectureId": "tst-x-1",
+    "text": "In adults, transcranial Doppler is mainly used to assess:",
+    "options": [
+      "Bone density",
+      "Severity of arterial stenosis",
+      "Brain waves",
+      "Skull fractures"
+    ],
+    "correct": 1
+  },
+  {
     "id": "tst-x-1-q002",
     "lectureId": "tst-x-1",
     "text": "What do X-rays primarily measure in imaging?",
@@ -1236,66 +1308,6 @@
     "correct": 2
   },
   {
-    "id": "tst-x-1-q007",
-    "lectureId": "tst-x-1",
-    "text": "What is the main difference between MRI and fMRI?",
-    "options": [
-      "MRI uses X-rays while fMRI does not",
-      "FMRI never uses a magnetic field",
-      "MRI shows structure while fMRI measures function",
-      "MRI is used only for the spine"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "tst-x-1-q008",
-    "lectureId": "tst-x-1",
-    "text": "The radioactive tracer used in a PET scan attaches to which substance in the blood?",
-    "options": [
-      "Oxygen",
-      "Glucose",
-      "Calcium",
-      "Iodine"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-1-q009",
-    "lectureId": "tst-x-1",
-    "text": "EEG can detect issues such as:",
-    "options": [
-      "Anxiety",
-      "Epilepsy",
-      "Sleep disruption",
-      "All of the above"
-    ],
-    "correct": 3
-  },
-  {
-    "id": "tst-x-1-q010",
-    "lectureId": "tst-x-1",
-    "text": "Which neuroimaging technique measures the magnetic field produced by neuronal electrical activity?",
-    "options": [
-      "EEG",
-      "MEG",
-      "NIRS",
-      "CT scan"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-1-q011",
-    "lectureId": "tst-x-1",
-    "text": "MEG allows doctors to assess:",
-    "options": [
-      "Epilepsy sources",
-      "Motor areas",
-      "Sensory areas",
-      "All of the above"
-    ],
-    "correct": 3
-  },
-  {
     "id": "tst-x-1-q012",
     "lectureId": "tst-x-1",
     "text": "NIRS is used to monitor brain oxygenation:",
@@ -1320,16 +1332,244 @@
     "correct": 0
   },
   {
-    "id": "tst-x-1-q014",
-    "lectureId": "tst-x-1",
-    "text": "In adults, transcranial Doppler is mainly used to assess:",
+    "id": "tst-x-2-q027",
+    "lectureId": "tst-x-2",
+    "text": "Which imaging modality is the technique of choice for serious head injury (head trauma)?",
     "options": [
-      "Bone density",
-      "Severity of arterial stenosis",
-      "Brain waves",
-      "Skull fractures"
+      "Ultrasound",
+      "MRI",
+      "CT",
+      "Myelography"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-2-q004",
+    "lectureId": "tst-x-2",
+    "text": "Abnormal blood vessels of the brain are known as:",
+    "options": [
+      "Hydrocephalus",
+      "Brain atrophy",
+      "Arteriovenous malformation (AVM)",
+      "Meningitis"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-2-q028",
+    "lectureId": "tst-x-2",
+    "text": "Which type of contrast medium is used in CT?",
+    "options": [
+      "Gadolinium",
+      "Iodinated contrast",
+      "Barium sulfate",
+      "Air"
     ],
     "correct": 1
+  },
+  {
+    "id": "tst-x-2-q029",
+    "lectureId": "tst-x-2",
+    "text": "Relative contraindications to IV contrast in head CT include:",
+    "options": [
+      "Allergy (hypersensitivity) and renal failure",
+      "Headache and dizziness",
+      "Head injury and fracture",
+      "Claustrophobia and anxiety"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "tst-x-2-q006",
+    "lectureId": "tst-x-2",
+    "text": "Which imaging modality can image bone, soft tissue and blood vessels all at the same time?",
+    "options": [
+      "Plain X-ray",
+      "CT scan",
+      "Ultrasound",
+      "EEG"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-2-q007",
+    "lectureId": "tst-x-2",
+    "text": "Which of the following is an advantage of CT compared to MRI?",
+    "options": [
+      "Better soft tissue contrast",
+      "Less sensitive to patient movement",
+      "No radiation exposure",
+      "Never requires contrast"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-2-q030",
+    "lectureId": "tst-x-2",
+    "text": "Which modality uses ionizing radiation and provides excellent assessment of skull bone detail?",
+    "options": [
+      "MRI",
+      "Ultrasound",
+      "CT",
+      "None of the above"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-2-q031",
+    "lectureId": "tst-x-2",
+    "text": "Which imaging modality is best for evaluating brain structure in patients with metallic implants?",
+    "options": [
+      "MRI",
+      "CT",
+      "PET",
+      "Ultrasound"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-2-q032",
+    "lectureId": "tst-x-2",
+    "text": "No radiation remains in a patient's body after ___ exam.",
+    "options": [
+      "CT",
+      "PET",
+      "Radionuclide imaging",
+      "SPECT"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "tst-x-2-q009",
+    "lectureId": "tst-x-2",
+    "text": "After IV contrast, how long should mothers avoid breastfeeding?",
+    "options": [
+      "2-4 hours",
+      "6-12 hours",
+      "24-48 hours",
+      "1 week"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-2-q033",
+    "lectureId": "tst-x-2",
+    "text": "The double rim sign is seen in:",
+    "options": [
+      "Meningioma",
+      "Brain abscess",
+      "Multiple sclerosis",
+      "Lymphoma"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-2-q034",
+    "lectureId": "tst-x-2",
+    "text": "Hounsfield units (attenuation numbers) are used in:",
+    "options": [
+      "MRI",
+      "Ultrasound",
+      "CT",
+      "EEG"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-2-q013",
+    "lectureId": "tst-x-2",
+    "text": "What is the approximate HU value of air on brain CT?",
+    "options": [
+      "-1000 or -300",
+      "0",
+      "+40",
+      "+1000"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "tst-x-2-q014",
+    "lectureId": "tst-x-2",
+    "text": "Water and CSF on brain CT have an HU value near ___, and CSF appears:",
+    "options": [
+      "-1000, bright white",
+      "0, black",
+      "+100, gray",
+      "+1000, white"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-2-q015",
+    "lectureId": "tst-x-2",
+    "text": "Which tissue has the highest HU value on brain CT?",
+    "options": [
+      "Air",
+      "CSF",
+      "Bone",
+      "Brain"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-2-q016",
+    "lectureId": "tst-x-2",
+    "text": "What is the CT density of an acute intracerebral hematoma (Blood)?",
+    "options": [
+      "-1000 HU",
+      "0 to 10 HU",
+      "40 to 90 HU",
+      "500 to 3000 HU"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-2-q019",
+    "lectureId": "tst-x-2",
+    "text": "In the possibility of fractures, which two CT films are printed?",
+    "options": [
+      "Lung and bone windows",
+      "Soft tissue and bone windows",
+      "Brain and lung windows",
+      "Abdominal and bone windows"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-2-q021",
+    "lectureId": "tst-x-2",
+    "text": "Where is a subdural hematoma located?",
+    "options": [
+      "Between dura and skull",
+      "Between dura and arachnoid",
+      "Between arachnoid and pia",
+      "Within the brain substance"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-2-q023",
+    "lectureId": "tst-x-2",
+    "text": "Which subdural hematoma may be easily overlooked on CT because it becomes isodense?",
+    "options": [
+      "Acute",
+      "Subacute",
+      "Chronic",
+      "Calcified"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-2-q035",
+    "lectureId": "tst-x-2",
+    "text": "A skull fracture is most often associated with which hemorrhage?",
+    "options": [
+      "Epidural hematoma",
+      "Subdural hematoma",
+      "Intraventricular hemorrhage",
+      "Subarachnoid hemorrhage"
+    ],
+    "correct": 0
   },
   {
     "id": "tst-x-2-q001",
@@ -1368,18 +1608,6 @@
     "correct": 3
   },
   {
-    "id": "tst-x-2-q004",
-    "lectureId": "tst-x-2",
-    "text": "Abnormal blood vessels of the brain are known as:",
-    "options": [
-      "Hydrocephalus",
-      "Brain atrophy",
-      "Arteriovenous malformation (AVM)",
-      "Meningitis"
-    ],
-    "correct": 2
-  },
-  {
     "id": "tst-x-2-q005",
     "lectureId": "tst-x-2",
     "text": "Which patient should avoid contrast-enhanced brain CT?",
@@ -1388,30 +1616,6 @@
       "Patient with hypersensitivity to iodinated contrast",
       "Patient with head injury",
       "Patient with brain tumor"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-2-q006",
-    "lectureId": "tst-x-2",
-    "text": "Which imaging modality can image bone, soft tissue and blood vessels all at the same time?",
-    "options": [
-      "Plain X-ray",
-      "CT scan",
-      "Ultrasound",
-      "EEG"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-2-q007",
-    "lectureId": "tst-x-2",
-    "text": "Which of the following is an advantage of CT compared to MRI?",
-    "options": [
-      "Better soft tissue contrast",
-      "Less sensitive to patient movement",
-      "No radiation exposure",
-      "Never requires contrast"
     ],
     "correct": 1
   },
@@ -1426,18 +1630,6 @@
       "Bone fracture"
     ],
     "correct": 0
-  },
-  {
-    "id": "tst-x-2-q009",
-    "lectureId": "tst-x-2",
-    "text": "After IV contrast, how long should mothers avoid breastfeeding?",
-    "options": [
-      "2-4 hours",
-      "6-12 hours",
-      "24-48 hours",
-      "1 week"
-    ],
-    "correct": 2
   },
   {
     "id": "tst-x-2-q010",
@@ -1476,54 +1668,6 @@
     "correct": 0
   },
   {
-    "id": "tst-x-2-q013",
-    "lectureId": "tst-x-2",
-    "text": "What is the approximate HU value of air on brain CT?",
-    "options": [
-      "-1000 or -300",
-      "0",
-      "+40",
-      "+1000"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "tst-x-2-q014",
-    "lectureId": "tst-x-2",
-    "text": "Water and CSF on brain CT have an HU value near:",
-    "options": [
-      "-1000",
-      "0",
-      "+100",
-      "+1000"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-2-q015",
-    "lectureId": "tst-x-2",
-    "text": "Which tissue has the highest HU value on brain CT?",
-    "options": [
-      "Air",
-      "CSF",
-      "Bone",
-      "Brain"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "tst-x-2-q016",
-    "lectureId": "tst-x-2",
-    "text": "What is the CT density of an acute intracerebral hematoma (Blood)?",
-    "options": [
-      "-1000 HU",
-      "0 to 10 HU",
-      "40 to 90 HU",
-      "500 to 3000 HU"
-    ],
-    "correct": 2
-  },
-  {
     "id": "tst-x-2-q017",
     "lectureId": "tst-x-2",
     "text": "How does CSF appear on brain CT?",
@@ -1548,18 +1692,6 @@
     "correct": 1
   },
   {
-    "id": "tst-x-2-q019",
-    "lectureId": "tst-x-2",
-    "text": "In the possibility of fractures, which two CT films are printed?",
-    "options": [
-      "Lung and bone windows",
-      "Soft tissue and bone windows",
-      "Brain and lung windows",
-      "Abdominal and bone windows"
-    ],
-    "correct": 1
-  },
-  {
     "id": "tst-x-2-q020",
     "lectureId": "tst-x-2",
     "text": "An acute intracerebral hematoma is localized:",
@@ -1568,18 +1700,6 @@
       "Within the brain substance",
       "Between dura and arachnoid",
       "In the subarachnoid space"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-2-q021",
-    "lectureId": "tst-x-2",
-    "text": "Where is a subdural hematoma located?",
-    "options": [
-      "Between dura and skull",
-      "Between dura and arachnoid",
-      "Between arachnoid and pia",
-      "Within the brain substance"
     ],
     "correct": 1
   },
@@ -1594,18 +1714,6 @@
       "Over 1 year old"
     ],
     "correct": 0
-  },
-  {
-    "id": "tst-x-2-q023",
-    "lectureId": "tst-x-2",
-    "text": "Which subdural hematoma may be easily overlooked on CT because it becomes isodense?",
-    "options": [
-      "Acute",
-      "Subacute",
-      "Chronic",
-      "Calcified"
-    ],
-    "correct": 1
   },
   {
     "id": "tst-x-2-q024",
@@ -1644,30 +1752,6 @@
     "correct": 1
   },
   {
-    "id": "tst-x-3-q001",
-    "lectureId": "tst-x-3",
-    "text": "MRI magnetic fields emit radio waves to manipulate the magnetic position of the body's:",
-    "options": [
-      "Electrons",
-      "Hydrogen protons",
-      "Calcium ions",
-      "Neutrons"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-3-q002",
-    "lectureId": "tst-x-3",
-    "text": "One benefit of MRI in the central nervous system is that radiofrequency signals:",
-    "options": [
-      "Readily penetrate the skull and spinal column",
-      "Are completely blocked by the skull",
-      "Always need iodinated contrast",
-      "Cause ionizing damage"
-    ],
-    "correct": 0
-  },
-  {
     "id": "tst-x-3-q003",
     "lectureId": "tst-x-3",
     "text": "Which of the following is an indication for brain MRI?",
@@ -1678,6 +1762,18 @@
       "Gallbladder stones"
     ],
     "correct": 2
+  },
+  {
+    "id": "tst-x-3-q022",
+    "lectureId": "tst-x-3",
+    "text": "Which imaging modality is best for visualizing brain anatomy?",
+    "options": [
+      "CT (Computed Tomography)",
+      "MRI (Magnetic Resonance Imaging)",
+      "PET (Positron Emission Tomography)",
+      "Ultrasound"
+    ],
+    "correct": 1
   },
   {
     "id": "tst-x-3-q004",
@@ -1692,52 +1788,40 @@
     "correct": 2
   },
   {
-    "id": "tst-x-3-q005",
-    "lectureId": "tst-x-3",
-    "text": "Which patient should not undergo MRI?",
-    "options": [
-      "Patient with metallic foreign body in the eye",
-      "Patient with headache",
-      "Patient with seizures",
-      "Patient with multiple sclerosis"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "tst-x-3-q006",
-    "lectureId": "tst-x-3",
-    "text": "For a claustrophobic patient during MRI, it is preferable to provide:",
-    "options": [
-      "A chaperone",
-      "A lead apron",
-      "Iodinated contrast",
-      "A gonad shield"
-    ],
-    "correct": 0
-  },
-  {
     "id": "tst-x-3-q007",
     "lectureId": "tst-x-3",
     "text": "Before injecting gadolinium, which test must be normal?",
     "options": [
       "Liver function",
       "Thyroid function",
-      "Kidney function (GFR)",
+      "Renal (kidney) function (GFR)",
       "Lung function"
     ],
     "correct": 2
   },
   {
-    "id": "tst-x-3-q008",
+    "id": "tst-x-3-q023",
     "lectureId": "tst-x-3",
-    "text": "How is the patient positioned for brain MRI?",
+    "text": "When positioning brain MRI, the main reason for providing cushions around the head is for:",
     "options": [
-      "Prone, feet first",
-      "Lateral decubitus",
-      "Supine, head first",
-      "Erect sitting"
+      "Immobilization",
+      "Extra comfort",
+      "Reduce noise",
+      "Reduce heat"
     ],
-    "correct": 2
+    "correct": 0
+  },
+  {
+    "id": "tst-x-3-q024",
+    "lectureId": "tst-x-3",
+    "text": "A common MRI artifact caused by patient movement is:",
+    "options": [
+      "Ghosting artifact",
+      "Chemical shift",
+      "Aliasing",
+      "Susceptibility artifact"
+    ],
+    "correct": 0
   },
   {
     "id": "tst-x-3-q009",
@@ -1764,18 +1848,6 @@
     "correct": 0
   },
   {
-    "id": "tst-x-3-q011",
-    "lectureId": "tst-x-3",
-    "text": "T1 SE coronal slices of the brain should cover from the frontal sinus to the:",
-    "options": [
-      "Occipital protuberance",
-      "Nasal bone",
-      "Hard palate",
-      "Mandible"
-    ],
-    "correct": 0
-  },
-  {
     "id": "tst-x-3-q012",
     "lectureId": "tst-x-3",
     "text": "Which MRI sequence is recommended for investigation of stroke and TIA?",
@@ -1788,38 +1860,14 @@
     "correct": 1
   },
   {
-    "id": "tst-x-3-q013",
-    "lectureId": "tst-x-3",
-    "text": "Syringomyelia (syrinx) is an indication for contrast-enhanced:",
-    "options": [
-      "Plain X-ray",
-      "MRI",
-      "Ultrasound",
-      "EEG"
-    ],
-    "correct": 1
-  },
-  {
     "id": "tst-x-3-q014",
     "lectureId": "tst-x-3",
     "text": "What is the recommended dose of gadolinium in brain MRI?",
     "options": [
       "0.03 mmol/kg",
       "0.1 mmol/kg",
-      "20 mmol/kg",
-      "10 mmol/kg"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-3-q015",
-    "lectureId": "tst-x-3",
-    "text": "Which MRI sequence gives better pathological details?",
-    "options": [
-      "T1-weighted",
-      "T2-weighted",
-      "Localizer",
-      "Scout view"
+      "10 mmol/kg",
+      "20 mmol/kg"
     ],
     "correct": 1
   },
@@ -1832,18 +1880,6 @@
       "Dark",
       "Identical to fat",
       "Invisible"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-3-q017",
-    "lectureId": "tst-x-3",
-    "text": "FLAIR is similar to T2 except for:",
-    "options": [
-      "Fat suppression",
-      "Free water suppression",
-      "Bone suppression",
-      "Blood suppression"
     ],
     "correct": 1
   },
@@ -1896,26 +1932,110 @@
     "correct": 0
   },
   {
-    "id": "tst-x-4-q001",
-    "lectureId": "tst-x-4",
-    "text": "The sacrum is formed by:",
+    "id": "tst-x-3-q001",
+    "lectureId": "tst-x-3",
+    "text": "MRI magnetic fields emit radio waves to manipulate the magnetic position of the body's:",
     "options": [
-      "Five fused vertebrae",
-      "Four fused vertebrae",
-      "Seven separate vertebrae",
-      "Twelve separate vertebrae"
+      "Electrons",
+      "Hydrogen protons",
+      "Calcium ions",
+      "Neutrons"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-3-q002",
+    "lectureId": "tst-x-3",
+    "text": "One benefit of MRI in the central nervous system is that radiofrequency signals:",
+    "options": [
+      "Readily penetrate the skull and spinal column",
+      "Are completely blocked by the skull",
+      "Always need iodinated contrast",
+      "Cause ionizing damage"
     ],
     "correct": 0
   },
   {
-    "id": "tst-x-4-q002",
-    "lectureId": "tst-x-4",
-    "text": "The coccyx (tailbone) is formed by:",
+    "id": "tst-x-3-q005",
+    "lectureId": "tst-x-3",
+    "text": "Which patient should not undergo MRI?",
     "options": [
-      "Two fused bones",
-      "Four fused bones",
-      "Seven fused bones",
-      "Twelve fused bones"
+      "Patient with metallic foreign body in the eye",
+      "Patient with headache",
+      "Patient with seizures",
+      "Patient with multiple sclerosis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "tst-x-3-q006",
+    "lectureId": "tst-x-3",
+    "text": "For a claustrophobic patient during MRI, it is preferable to provide:",
+    "options": [
+      "A chaperone",
+      "A lead apron",
+      "Iodinated contrast",
+      "A gonad shield"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "tst-x-3-q008",
+    "lectureId": "tst-x-3",
+    "text": "How is the patient positioned for brain MRI?",
+    "options": [
+      "Prone, feet first",
+      "Lateral decubitus",
+      "Supine, head first",
+      "Erect sitting"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-3-q011",
+    "lectureId": "tst-x-3",
+    "text": "T1 SE coronal slices of the brain should cover from the frontal sinus to the:",
+    "options": [
+      "Occipital protuberance",
+      "Nasal bone",
+      "Hard palate",
+      "Mandible"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "tst-x-3-q013",
+    "lectureId": "tst-x-3",
+    "text": "Syringomyelia (syrinx) is an indication for contrast-enhanced:",
+    "options": [
+      "Plain X-ray",
+      "MRI",
+      "Ultrasound",
+      "EEG"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-3-q015",
+    "lectureId": "tst-x-3",
+    "text": "Which MRI sequence gives better pathological details?",
+    "options": [
+      "T1-weighted",
+      "T2-weighted",
+      "Localizer",
+      "Scout view"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-3-q017",
+    "lectureId": "tst-x-3",
+    "text": "FLAIR is similar to T2 except for:",
+    "options": [
+      "Fat suppression",
+      "Free water suppression",
+      "Bone suppression",
+      "Blood suppression"
     ],
     "correct": 1
   },
@@ -1924,34 +2044,22 @@
     "lectureId": "tst-x-4",
     "text": "The intervertebral discs are pads of:",
     "options": [
-      "Compact bone",
-      "Flexible fibrocartilage",
-      "Skeletal muscle",
-      "Adipose tissue"
+      "Compact bone that produce blood cells",
+      "Flexible fibrocartilage that cushion the vertebrae and absorb shocks",
+      "Skeletal muscle that store calcium",
+      "Adipose tissue that protect the heart and lungs"
     ],
     "correct": 1
   },
   {
-    "id": "tst-x-4-q004",
+    "id": "tst-x-4-q025",
     "lectureId": "tst-x-4",
-    "text": "What is the main function of the intervertebral disc?",
+    "text": "Which vertebrae support the weight of the head and which bear the weight of the body?",
     "options": [
-      "Cushion the vertebrae and absorb shocks",
-      "Produce blood cells",
-      "Store calcium only",
-      "Protect the heart and lungs"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "tst-x-4-q005",
-    "lectureId": "tst-x-4",
-    "text": "What is the main function of the cervical vertebrae?",
-    "options": [
-      "Hold the rib cage",
-      "Support the weight of the head",
-      "Bear the weight of the body",
-      "Connect the spine with hip bones"
+      "Thoracic and sacral",
+      "Cervical and lumbar",
+      "Lumbar only",
+      "Coccygeal and thoracic"
     ],
     "correct": 1
   },
@@ -1968,18 +2076,6 @@
     "correct": 1
   },
   {
-    "id": "tst-x-4-q007",
-    "lectureId": "tst-x-4",
-    "text": "What is the main function of the lumbar vertebrae?",
-    "options": [
-      "Support the weight of the head",
-      "Hold the rib cage",
-      "Bear the weight of the body",
-      "Connect the spine with hip bones"
-    ],
-    "correct": 2
-  },
-  {
     "id": "tst-x-4-q008",
     "lectureId": "tst-x-4",
     "text": "The sacrum connects the spine with the:",
@@ -1992,14 +2088,14 @@
     "correct": 2
   },
   {
-    "id": "tst-x-4-q009",
+    "id": "tst-x-4-q026",
     "lectureId": "tst-x-4",
-    "text": "The coccyx serves as an attachment for:",
+    "text": "Which part of the spine serves as an attachment for the pelvic floor ligaments and muscles?",
     "options": [
-      "Neck muscles",
-      "Pelvic floor ligaments and muscles",
-      "Rib cage",
-      "Diaphragm only"
+      "Cervical vertebrae",
+      "Coccyx",
+      "Thoracic vertebrae",
+      "Lumbar vertebrae"
     ],
     "correct": 1
   },
@@ -2028,18 +2124,6 @@
     "correct": 3
   },
   {
-    "id": "tst-x-4-q012",
-    "lectureId": "tst-x-4",
-    "text": "Spine imaging methods include radiography, fluoroscopy, CT, MRI and:",
-    "options": [
-      "Mammography",
-      "Myelography",
-      "Echocardiography",
-      "EEG"
-    ],
-    "correct": 1
-  },
-  {
     "id": "tst-x-4-q013",
     "lectureId": "tst-x-4",
     "text": "Which imaging test is usually one of the first tests ordered for a back or neck problem?",
@@ -2048,18 +2132,6 @@
       "Myelography",
       "Plain X-ray",
       "PET scan"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "tst-x-4-q014",
-    "lectureId": "tst-x-4",
-    "text": "The conventional X-ray of the spine typically has how many views?",
-    "options": [
-      "Two",
-      "Three",
-      "Five",
-      "Eight"
     ],
     "correct": 2
   },
@@ -2112,48 +2184,12 @@
     "correct": 0
   },
   {
-    "id": "tst-x-4-q019",
-    "lectureId": "tst-x-4",
-    "text": "Spinal osteomyelitis is a:",
-    "options": [
-      "Bacterial infection",
-      "Viral infection",
-      "Congenital defect",
-      "Benign tumor"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "tst-x-4-q020",
-    "lectureId": "tst-x-4",
-    "text": "Why is CT preferred over MRI in spinal gunshot wounds?",
-    "options": [
-      "Metal bullet fragments are a risk in MRI",
-      "CT never uses radiation",
-      "MRI cannot show bones at all",
-      "CT is always cheaper than X-ray"
-    ],
-    "correct": 0
-  },
-  {
     "id": "tst-x-4-q021",
     "lectureId": "tst-x-4",
     "text": "The outer ring of the intervertebral disc with criss-crossing fibrous bands is called:",
     "options": [
       "Nucleus",
       "Annulus",
-      "Lamina",
-      "Pedicle"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-4-q022",
-    "lectureId": "tst-x-4",
-    "text": "The gel-filled center of the intervertebral disc is called:",
-    "options": [
-      "Annulus",
-      "Nucleus",
       "Lamina",
       "Pedicle"
     ],
@@ -2180,6 +2216,138 @@
       "MRI",
       "Ultrasound",
       "EEG"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-4-q001",
+    "lectureId": "tst-x-4",
+    "text": "The sacrum is formed by:",
+    "options": [
+      "Five fused vertebrae",
+      "Four fused vertebrae",
+      "Seven separate vertebrae",
+      "Twelve separate vertebrae"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "tst-x-4-q002",
+    "lectureId": "tst-x-4",
+    "text": "The coccyx (tailbone) is formed by:",
+    "options": [
+      "Two fused bones",
+      "Four fused bones",
+      "Seven fused bones",
+      "Twelve fused bones"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-4-q004",
+    "lectureId": "tst-x-4",
+    "text": "What is the main function of the intervertebral disc?",
+    "options": [
+      "Cushion the vertebrae and absorb shocks",
+      "Produce blood cells",
+      "Store calcium only",
+      "Protect the heart and lungs"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "tst-x-4-q005",
+    "lectureId": "tst-x-4",
+    "text": "What is the main function of the cervical vertebrae?",
+    "options": [
+      "Hold the rib cage",
+      "Support the weight of the head",
+      "Bear the weight of the body",
+      "Connect the spine with hip bones"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-4-q007",
+    "lectureId": "tst-x-4",
+    "text": "What is the main function of the lumbar vertebrae?",
+    "options": [
+      "Support the weight of the head",
+      "Hold the rib cage",
+      "Bear the weight of the body",
+      "Connect the spine with hip bones"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-4-q009",
+    "lectureId": "tst-x-4",
+    "text": "The coccyx serves as an attachment for:",
+    "options": [
+      "Neck muscles",
+      "Pelvic floor ligaments and muscles",
+      "Rib cage",
+      "Diaphragm only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-4-q012",
+    "lectureId": "tst-x-4",
+    "text": "Spine imaging methods include radiography, fluoroscopy, CT, MRI and:",
+    "options": [
+      "Mammography",
+      "Myelography",
+      "Echocardiography",
+      "EEG"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-4-q014",
+    "lectureId": "tst-x-4",
+    "text": "The conventional X-ray of the spine typically has how many views?",
+    "options": [
+      "Two",
+      "Three",
+      "Five",
+      "Eight"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-4-q019",
+    "lectureId": "tst-x-4",
+    "text": "Spinal osteomyelitis is a:",
+    "options": [
+      "Bacterial infection",
+      "Viral infection",
+      "Congenital defect",
+      "Benign tumor"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "tst-x-4-q020",
+    "lectureId": "tst-x-4",
+    "text": "Why is CT preferred over MRI in spinal gunshot wounds?",
+    "options": [
+      "Metal bullet fragments are a risk in MRI",
+      "CT never uses radiation",
+      "MRI cannot show bones at all",
+      "CT is always cheaper than X-ray"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "tst-x-4-q022",
+    "lectureId": "tst-x-4",
+    "text": "The gel-filled center of the intervertebral disc is called:",
+    "options": [
+      "Annulus",
+      "Nucleus",
+      "Lamina",
+      "Pedicle"
     ],
     "correct": 1
   },
@@ -2316,6 +2484,18 @@
     "correct": 1
   },
   {
+    "id": "tst-x-5-q025",
+    "lectureId": "tst-x-5",
+    "text": "Which region is examined in cervical myelography?",
+    "options": [
+      "Cervical spinal canal and cervical nerve roots",
+      "Lumbar canal only",
+      "Thoracic cavity only",
+      "Urinary tract"
+    ],
+    "correct": 0
+  },
+  {
     "id": "tst-x-5-q012",
     "lectureId": "tst-x-5",
     "text": "In cervical and lumbar myelography, the total dose of non-ionic contrast should not exceed:",
@@ -2376,18 +2556,6 @@
     "correct": 2
   },
   {
-    "id": "tst-x-5-q017",
-    "lectureId": "tst-x-5",
-    "text": "Single-slice MR myelography images are displayed with midsagittal:",
-    "options": [
-      "T1-weighted images",
-      "T2-weighted images",
-      "CT images",
-      "X-ray images"
-    ],
-    "correct": 1
-  },
-  {
     "id": "tst-x-5-q018",
     "lectureId": "tst-x-5",
     "text": "MR myelography is performed with an MRI unit of:",
@@ -2410,6 +2578,30 @@
       "It has replaced MRI"
     ],
     "correct": 1
+  },
+  {
+    "id": "tst-x-5-q026",
+    "lectureId": "tst-x-5",
+    "text": "Which examination may follow myelography?",
+    "options": [
+      "Abdominal ultrasound",
+      "CT myelography",
+      "Echocardiography",
+      "Bone densitometry"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-5-q027",
+    "lectureId": "tst-x-5",
+    "text": "What is CT myelography?",
+    "options": [
+      "CT performed without any spinal contrast in every case",
+      "An ultrasound examination of the spine",
+      "An MRI examination of the brain",
+      "CT performed after intrathecal contrast administration"
+    ],
+    "correct": 3
   },
   {
     "id": "tst-x-5-q020",
@@ -2436,18 +2628,6 @@
     "correct": 0
   },
   {
-    "id": "tst-x-5-q022",
-    "lectureId": "tst-x-5",
-    "text": "In CT myelography, lumbar puncture is performed at the level of:",
-    "options": [
-      "C1-C2",
-      "T12-L1",
-      "L4-L5",
-      "S1-S2"
-    ],
-    "correct": 2
-  },
-  {
     "id": "tst-x-5-q023",
     "lectureId": "tst-x-5",
     "text": "Which contrast agent is typically used in CT myelography?",
@@ -2472,28 +2652,64 @@
     "correct": 0
   },
   {
-    "id": "tst-x-6-q001",
-    "lectureId": "tst-x-6",
-    "text": "Which is the largest salivary gland?",
+    "id": "tst-x-5-q017",
+    "lectureId": "tst-x-5",
+    "text": "Single-slice MR myelography images are displayed with midsagittal:",
     "options": [
-      "Submandibular",
-      "Parotid",
-      "Sublingual",
-      "Minor salivary gland"
+      "T1-weighted images",
+      "T2-weighted images",
+      "CT images",
+      "X-ray images"
     ],
     "correct": 1
   },
   {
-    "id": "tst-x-6-q002",
-    "lectureId": "tst-x-6",
-    "text": "Why does the parotid gland appear isodense to fat on CT?",
+    "id": "tst-x-5-q022",
+    "lectureId": "tst-x-5",
+    "text": "In CT myelography, lumbar puncture is performed at the level of:",
     "options": [
-      "Nearly equal fat and glandular tissue",
-      "High bone content",
-      "Muscle tissue only",
-      "Air-filled spaces"
+      "C1-C2",
+      "T12-L1",
+      "L4-L5",
+      "S1-S2"
     ],
-    "correct": 0
+    "correct": 2
+  },
+  {
+    "id": "tst-x-6-q032",
+    "lectureId": "tst-x-6",
+    "text": "The largest and the smallest major salivary glands are, respectively:",
+    "options": [
+      "Submandibular and parotid",
+      "Parotid and sublingual",
+      "Sublingual and parotid",
+      "Parotid and submandibular"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-6-q033",
+    "lectureId": "tst-x-6",
+    "text": "Because it is composed of nearly equal fat and glandular tissue, the parotid gland on CT appears:",
+    "options": [
+      "Hyperdense like bone",
+      "Nearly isodense to fat",
+      "Hypodense like air",
+      "Isodense to muscle"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-6-q034",
+    "lectureId": "tst-x-6",
+    "text": "The parotid gland is divided into superficial and deep lobes by the:",
+    "options": [
+      "Masseter muscle",
+      "Retromandibular vein",
+      "Mylohyoid muscle",
+      "Hyoid bone"
+    ],
+    "correct": 1
   },
   {
     "id": "tst-x-6-q003",
@@ -2508,6 +2724,18 @@
     "correct": 3
   },
   {
+    "id": "tst-x-6-q035",
+    "lectureId": "tst-x-6",
+    "text": "The only nerve that passes through the substance of a gland is the:",
+    "options": [
+      "Facial nerve",
+      "Vagus nerve",
+      "Optic nerve",
+      "Phrenic nerve"
+    ],
+    "correct": 0
+  },
+  {
     "id": "tst-x-6-q004",
     "lectureId": "tst-x-6",
     "text": "Stensen's duct is the duct of the:",
@@ -2520,28 +2748,16 @@
     "correct": 0
   },
   {
-    "id": "tst-x-6-q005",
+    "id": "tst-x-6-q036",
     "lectureId": "tst-x-6",
-    "text": "Stensen's duct is about how long?",
+    "text": "Stensen's duct is about ___ long and opens opposite the ___:",
     "options": [
-      "1 cm",
-      "3 cm",
-      "5 cm",
-      "10 cm"
+      "1 cm, lower incisor",
+      "3 cm, first lower premolar",
+      "5 cm, second upper molar",
+      "10 cm, upper canine"
     ],
     "correct": 2
-  },
-  {
-    "id": "tst-x-6-q006",
-    "lectureId": "tst-x-6",
-    "text": "Stensen's duct opens opposite the:",
-    "options": [
-      "Second upper molar",
-      "First lower premolar",
-      "Upper canine",
-      "Lower incisor"
-    ],
-    "correct": 0
   },
   {
     "id": "tst-x-6-q007",
@@ -2552,18 +2768,6 @@
       "Submandibular gland",
       "Sublingual gland",
       "Lacrimal gland"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-6-q008",
-    "lectureId": "tst-x-6",
-    "text": "Which is the second largest salivary gland?",
-    "options": [
-      "Parotid",
-      "Submandibular",
-      "Sublingual",
-      "Minor salivary gland"
     ],
     "correct": 1
   },
@@ -2604,38 +2808,14 @@
     "correct": 2
   },
   {
-    "id": "tst-x-6-q012",
+    "id": "tst-x-6-q037",
     "lectureId": "tst-x-6",
-    "text": "Which is the smallest major salivary gland?",
+    "text": "There are about ___ minor salivary glands, and they contribute about ___ of the total saliva:",
     "options": [
-      "Parotid",
-      "Submandibular",
-      "Sublingual",
-      "Thyroid"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "tst-x-6-q013",
-    "lectureId": "tst-x-6",
-    "text": "About how many ducts of Rivinus open into the floor of the mouth?",
-    "options": [
-      "2",
-      "5",
-      "20",
-      "100"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "tst-x-6-q014",
-    "lectureId": "tst-x-6",
-    "text": "About how many minor salivary glands are present?",
-    "options": [
-      "45",
-      "150",
-      "450",
-      "1000"
+      "45, 50%",
+      "150, 75%",
+      "450, 10%",
+      "1000, 90%"
     ],
     "correct": 2
   },
@@ -2652,6 +2832,18 @@
     "correct": 0
   },
   {
+    "id": "tst-x-6-q038",
+    "lectureId": "tst-x-6",
+    "text": "Plain radiography of the salivary glands is described as the:",
+    "options": [
+      "Simplest, oldest and cheapest study",
+      "Most expensive study",
+      "Newest technique",
+      "Most invasive study"
+    ],
+    "correct": 0
+  },
+  {
     "id": "tst-x-6-q016",
     "lectureId": "tst-x-6",
     "text": "Which film is used to detect intraductal salivary stones?",
@@ -2662,18 +2854,6 @@
       "Abdominal film"
     ],
     "correct": 0
-  },
-  {
-    "id": "tst-x-6-q017",
-    "lectureId": "tst-x-6",
-    "text": "Which salivary stones may be missed on plain films?",
-    "options": [
-      "Large calcified stones",
-      "Small or radiolucent stones",
-      "Intraductal stones",
-      "Parotid duct stones"
-    ],
-    "correct": 1
   },
   {
     "id": "tst-x-6-q018",
@@ -2700,6 +2880,102 @@
     "correct": 0
   },
   {
+    "id": "tst-x-6-q039",
+    "lectureId": "tst-x-6",
+    "text": "Sialography is most commonly performed on which salivary gland?",
+    "options": [
+      "Sublingual gland",
+      "Parotid gland",
+      "Minor salivary glands",
+      "Lacrimal gland"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-6-q040",
+    "lectureId": "tst-x-6",
+    "text": "In sialography, water-soluble iodinated contrast is injected into the:",
+    "options": [
+      "Vein of the arm",
+      "Ductal system through the duct opening",
+      "Gland tissue directly by a needle",
+      "Subarachnoid space"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-6-q041",
+    "lectureId": "tst-x-6",
+    "text": "Sialography can be performed as:",
+    "options": [
+      "Conventional sialography only",
+      "Conventional, CT or MR sialography",
+      "MR sialography only",
+      "CT sialography only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-6-q042",
+    "lectureId": "tst-x-6",
+    "text": "Before sialography, the patient may suck on a lemon in order to:",
+    "options": [
+      "Reduce the contrast dose",
+      "Numb the oral mucosa",
+      "Make the duct opening clear for cannulation",
+      "Stop saliva production"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-6-q043",
+    "lectureId": "tst-x-6",
+    "text": "Which of the following is a contraindication for sialography because it can worsen the infection?",
+    "options": [
+      "Acute sialadenitis",
+      "Chronic sialadenitis",
+      "Sialolithiasis",
+      "Ductal stricture"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "tst-x-6-q044",
+    "lectureId": "tst-x-6",
+    "text": "Which of the following is a contraindication for sialography?",
+    "options": [
+      "Pregnancy",
+      "Allergy to iodinated contrast",
+      "Acute sialadenitis",
+      "All of the above"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "tst-x-6-q045",
+    "lectureId": "tst-x-6",
+    "text": "A patient with known iodinated contrast allergy needs ductal imaging of the salivary gland. The best examination is:",
+    "options": [
+      "MR sialography",
+      "Conventional sialography",
+      "CT with IV contrast",
+      "Plain radiography"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "tst-x-6-q046",
+    "lectureId": "tst-x-6",
+    "text": "Which sialography technique can be performed during acute sialadenitis?",
+    "options": [
+      "Conventional sialography",
+      "MR sialography",
+      "Digital subtraction sialography",
+      "None of them"
+    ],
+    "correct": 1
+  },
+  {
     "id": "tst-x-6-q020",
     "lectureId": "tst-x-6",
     "text": "High-resolution ultrasonography (HRUS) can detect salivary stones larger than:",
@@ -2710,6 +2986,18 @@
       "20 mm"
     ],
     "correct": 1
+  },
+  {
+    "id": "tst-x-6-q047",
+    "lectureId": "tst-x-6",
+    "text": "What is the first imaging investigation for salivary gland disease (swelling)?",
+    "options": [
+      "HRUS",
+      "PET",
+      "Angiography",
+      "Skull X-ray"
+    ],
+    "correct": 0
   },
   {
     "id": "tst-x-6-q021",
@@ -2736,18 +3024,6 @@
     "correct": 1
   },
   {
-    "id": "tst-x-6-q023",
-    "lectureId": "tst-x-6",
-    "text": "Compared to CT, MRI of the salivary glands is better for demonstrating:",
-    "options": [
-      "Calcification",
-      "Osseous lesions",
-      "Perineural spread",
-      "Calculi"
-    ],
-    "correct": 2
-  },
-  {
     "id": "tst-x-6-q024",
     "lectureId": "tst-x-6",
     "text": "Which examination is usually enough for sialolithiasis?",
@@ -2768,6 +3044,18 @@
       "Ultrasound",
       "CT",
       "Radionuclide imaging"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-6-q048",
+    "lectureId": "tst-x-6",
+    "text": "Which structure cannot be evaluated optimally by either CT or MRI?",
+    "options": [
+      "Bone erosion",
+      "Lymph nodes",
+      "Ductal system",
+      "Tumor extent"
     ],
     "correct": 2
   },
@@ -2808,6 +3096,30 @@
     "correct": 1
   },
   {
+    "id": "tst-x-6-q049",
+    "lectureId": "tst-x-6",
+    "text": "On Tc-99m pertechnetate scan, most salivary neoplasms (benign and malignant) appear as:",
+    "options": [
+      "Hot spots",
+      "Cold spots",
+      "Normal uptake",
+      "Bone uptake"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-6-q050",
+    "lectureId": "tst-x-6",
+    "text": "Which salivary tumor appears as a hot spot on Tc-99m pertechnetate scan?",
+    "options": [
+      "Mucoepidermoid carcinoma",
+      "Lipoma",
+      "Warthin's tumor",
+      "Ranula"
+    ],
+    "correct": 2
+  },
+  {
     "id": "tst-x-6-q029",
     "lectureId": "tst-x-6",
     "text": "Salivary gland stones are mostly composed of:",
@@ -2818,6 +3130,18 @@
       "Uric acid"
     ],
     "correct": 1
+  },
+  {
+    "id": "tst-x-6-q051",
+    "lectureId": "tst-x-6",
+    "text": "Salivary stones are most common in the:",
+    "options": [
+      "Parotid gland",
+      "Sublingual gland",
+      "Submandibular gland",
+      "Minor glands"
+    ],
+    "correct": 2
   },
   {
     "id": "tst-x-6-q030",
@@ -2844,6 +3168,126 @@
     "correct": 2
   },
   {
+    "id": "tst-x-6-q001",
+    "lectureId": "tst-x-6",
+    "text": "Which is the largest salivary gland?",
+    "options": [
+      "Submandibular",
+      "Parotid",
+      "Sublingual",
+      "Minor salivary gland"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-6-q002",
+    "lectureId": "tst-x-6",
+    "text": "Why does the parotid gland appear isodense to fat on CT?",
+    "options": [
+      "Nearly equal fat and glandular tissue",
+      "High bone content",
+      "Muscle tissue only",
+      "Air-filled spaces"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "tst-x-6-q005",
+    "lectureId": "tst-x-6",
+    "text": "Stensen's duct is about how long?",
+    "options": [
+      "1 cm",
+      "3 cm",
+      "5 cm",
+      "10 cm"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-6-q006",
+    "lectureId": "tst-x-6",
+    "text": "Stensen's duct opens opposite the:",
+    "options": [
+      "Second upper molar",
+      "First lower premolar",
+      "Upper canine",
+      "Lower incisor"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "tst-x-6-q008",
+    "lectureId": "tst-x-6",
+    "text": "Which is the second largest salivary gland?",
+    "options": [
+      "Parotid",
+      "Submandibular",
+      "Sublingual",
+      "Minor salivary gland"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-6-q012",
+    "lectureId": "tst-x-6",
+    "text": "Which is the smallest major salivary gland?",
+    "options": [
+      "Parotid",
+      "Submandibular",
+      "Sublingual",
+      "Thyroid"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-6-q013",
+    "lectureId": "tst-x-6",
+    "text": "About how many ducts of Rivinus open into the floor of the mouth?",
+    "options": [
+      "2",
+      "5",
+      "20",
+      "100"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-6-q014",
+    "lectureId": "tst-x-6",
+    "text": "About how many minor salivary glands are present?",
+    "options": [
+      "45",
+      "150",
+      "450",
+      "1000"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-6-q017",
+    "lectureId": "tst-x-6",
+    "text": "Which salivary stones may be missed on plain films?",
+    "options": [
+      "Large calcified stones",
+      "Small or radiolucent stones",
+      "Intraductal stones",
+      "Parotid duct stones"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-6-q023",
+    "lectureId": "tst-x-6",
+    "text": "Compared to CT, MRI of the salivary glands is better for demonstrating:",
+    "options": [
+      "Calcification",
+      "Osseous lesions",
+      "Perineural spread",
+      "Calculi"
+    ],
+    "correct": 2
+  },
+  {
     "id": "tst-x-7-q001",
     "lectureId": "tst-x-7",
     "text": "Mammography is an imaging technique that uses:",
@@ -2852,18 +3296,6 @@
       "High-frequency sound waves",
       "Strong magnetic fields",
       "Radioactive tracers"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "tst-x-7-q002",
-    "lectureId": "tst-x-7",
-    "text": "Mammography is mainly used for the early detection of:",
-    "options": [
-      "Breast cancer",
-      "Lung cancer",
-      "Kidney stones",
-      "Liver cirrhosis"
     ],
     "correct": 0
   },
@@ -2940,6 +3372,18 @@
     "correct": 2
   },
   {
+    "id": "tst-x-7-q027",
+    "lectureId": "tst-x-7",
+    "text": "The nipple should be demonstrated in profile on:",
+    "options": [
+      "No view",
+      "At least one view",
+      "The MLO view only",
+      "The ML view only"
+    ],
+    "correct": 1
+  },
+  {
     "id": "tst-x-7-q009",
     "lectureId": "tst-x-7",
     "text": "The central portion of the breast is mainly composed of:",
@@ -2950,6 +3394,18 @@
       "Bone"
     ],
     "correct": 1
+  },
+  {
+    "id": "tst-x-7-q028",
+    "lectureId": "tst-x-7",
+    "text": "The retromammary space is filled with:",
+    "options": [
+      "Adipose tissue",
+      "Glandular tissue",
+      "Muscle tissue",
+      "Fluid"
+    ],
+    "correct": 0
   },
   {
     "id": "tst-x-7-q010",
@@ -2964,6 +3420,18 @@
     "correct": 0
   },
   {
+    "id": "tst-x-7-q029",
+    "lectureId": "tst-x-7",
+    "text": "An intramammary lymph node is most commonly located in the:",
+    "options": [
+      "Upper inner quadrant",
+      "Upper outer quadrant",
+      "Lower inner quadrant",
+      "Lower outer quadrant"
+    ],
+    "correct": 1
+  },
+  {
     "id": "tst-x-7-q011",
     "lectureId": "tst-x-7",
     "text": "Which breast type is common in pregnant or lactating females?",
@@ -2974,6 +3442,18 @@
       "Male breast"
     ],
     "correct": 1
+  },
+  {
+    "id": "tst-x-7-q030",
+    "lectureId": "tst-x-7",
+    "text": "During puberty, the breast on mammography usually appears:",
+    "options": [
+      "Very dense (mostly white)",
+      "Almost entirely fatty",
+      "Completely black",
+      "Calcified"
+    ],
+    "correct": 0
   },
   {
     "id": "tst-x-7-q012",
@@ -3012,16 +3492,52 @@
     "correct": 2
   },
   {
-    "id": "tst-x-7-q015",
+    "id": "tst-x-7-q031",
     "lectureId": "tst-x-7",
-    "text": "Breast carcinoma on mammography typically appears as a mass with:",
+    "text": "The breast of a woman over 50 years is classified as:",
     "options": [
-      "Smooth well-defined margins",
-      "Clustered calcifications and irregular margins",
-      "Slightly higher density only",
-      "No margins"
+      "Fibro-glandular",
+      "Fibro-fatty",
+      "Fatty",
+      "Dense"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-7-q032",
+    "lectureId": "tst-x-7",
+    "text": "Mammography is generally more accurate in:",
+    "options": [
+      "Premenopausal women",
+      "Postmenopausal women",
+      "Pregnant women",
+      "Lactating women"
     ],
     "correct": 1
+  },
+  {
+    "id": "tst-x-7-q033",
+    "lectureId": "tst-x-7",
+    "text": "Dense breast tissue affects mammography by:",
+    "options": [
+      "Lowering its sensitivity (masking lesions)",
+      "Increasing its sensitivity",
+      "Removing the need for compression",
+      "Lowering the radiation dose"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "tst-x-7-q034",
+    "lectureId": "tst-x-7",
+    "text": "A mass with clustered calcifications and irregular margins suggests:",
+    "options": [
+      "Fibroadenoma",
+      "Cyst",
+      "Breast carcinoma",
+      "Fibrocystic disease"
+    ],
+    "correct": 2
   },
   {
     "id": "tst-x-7-q016",
@@ -3084,6 +3600,66 @@
     "correct": 0
   },
   {
+    "id": "tst-x-7-q035",
+    "lectureId": "tst-x-7",
+    "text": "On the day of mammography, the patient should avoid deodorant and powder because they:",
+    "options": [
+      "Increase the radiation dose",
+      "Can appear as spots on the image",
+      "Cause contrast allergy",
+      "Damage the paddle"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-7-q036",
+    "lectureId": "tst-x-7",
+    "text": "Which of the following can interfere with the mammographic image?",
+    "options": [
+      "Breast implants and powder",
+      "Drinking water",
+      "Wearing a gown",
+      "Standing upright"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "tst-x-7-q037",
+    "lectureId": "tst-x-7",
+    "text": "A mammography examination usually takes about:",
+    "options": [
+      "5 minutes",
+      "2 hours",
+      "30 minutes",
+      "1 day"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-7-q038",
+    "lectureId": "tst-x-7",
+    "text": "During the exposure, the patient may be asked to:",
+    "options": [
+      "Drink water",
+      "Lie prone",
+      "Hold her breath for a few seconds",
+      "Move her arm"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-7-q039",
+    "lectureId": "tst-x-7",
+    "text": "Which statement about radiation after mammography is correct?",
+    "options": [
+      "It stays in the body for a week",
+      "No radiation remains in the body",
+      "The patient must be isolated",
+      "It stays in the breast tissue"
+    ],
+    "correct": 1
+  },
+  {
     "id": "tst-x-7-q021",
     "lectureId": "tst-x-7",
     "text": "Mammography films are:",
@@ -3104,6 +3680,30 @@
       "30-50%",
       "70-80%",
       "90-100%"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-7-q040",
+    "lectureId": "tst-x-7",
+    "text": "Breast tomosynthesis is also called:",
+    "options": [
+      "2-D mammography",
+      "Breast ultrasound",
+      "3-D mammography",
+      "Breast MRI"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-7-q041",
+    "lectureId": "tst-x-7",
+    "text": "What are the two standard routine projections in mammography?",
+    "options": [
+      "ML and XCCL",
+      "CC and MLO",
+      "AP and lateral",
+      "PA and oblique"
     ],
     "correct": 1
   },
@@ -3132,6 +3732,42 @@
     "correct": 3
   },
   {
+    "id": "tst-x-7-q042",
+    "lectureId": "tst-x-7",
+    "text": "Which portion of the breast is best imaged on the CC projection?",
+    "options": [
+      "Axillary tail",
+      "Pectoral muscle",
+      "Medial portion",
+      "Inframammary fold"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-7-q043",
+    "lectureId": "tst-x-7",
+    "text": "Which portion of the breast is poorly visualized on the CC projection?",
+    "options": [
+      "Medial portion",
+      "Lateral portion",
+      "Subareolar portion",
+      "Central portion"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-7-q044",
+    "lectureId": "tst-x-7",
+    "text": "Which projection demonstrates the posterior lateral breast tissue not seen on the CC view?",
+    "options": [
+      "XCCL",
+      "ML",
+      "MLO",
+      "Cleavage view"
+    ],
+    "correct": 0
+  },
+  {
     "id": "tst-x-7-q025",
     "lectureId": "tst-x-7",
     "text": "In the MLO projection, the tube is usually angled at:",
@@ -3152,6 +3788,30 @@
       "MLO",
       "ML",
       "XCCL"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-7-q002",
+    "lectureId": "tst-x-7",
+    "text": "Mammography is mainly used for the early detection of:",
+    "options": [
+      "Breast cancer",
+      "Lung cancer",
+      "Kidney stones",
+      "Liver cirrhosis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "tst-x-7-q015",
+    "lectureId": "tst-x-7",
+    "text": "Breast carcinoma on mammography typically appears as a mass with:",
+    "options": [
+      "Smooth well-defined margins",
+      "Clustered calcifications and irregular margins",
+      "Slightly higher density only",
+      "No margins"
     ],
     "correct": 1
   }
