@@ -2568,30 +2568,6 @@
     "correct": 0
   },
   {
-    "id": "tst-x-6-q032",
-    "lectureId": "tst-x-6",
-    "text": "The largest and the smallest major salivary glands are, respectively:",
-    "options": [
-      "Submandibular and parotid",
-      "Parotid and sublingual",
-      "Sublingual and parotid",
-      "Parotid and submandibular"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-6-q033",
-    "lectureId": "tst-x-6",
-    "text": "Because it is composed of nearly equal fat and glandular tissue, the parotid gland on CT appears:",
-    "options": [
-      "Hyperdense like bone",
-      "Nearly isodense to fat",
-      "Hypodense like air",
-      "Isodense to muscle"
-    ],
-    "correct": 1
-  },
-  {
     "id": "tst-x-6-q034",
     "lectureId": "tst-x-6",
     "text": "The parotid gland is divided into superficial and deep lobes by the:",
@@ -2602,18 +2578,6 @@
       "Hyoid bone"
     ],
     "correct": 1
-  },
-  {
-    "id": "tst-x-6-q003",
-    "lectureId": "tst-x-6",
-    "text": "Which of the following passes through the parotid gland?",
-    "options": [
-      "Branch of facial nerve",
-      "Retromandibular vein",
-      "Intraparotid lymph node",
-      "All of the above"
-    ],
-    "correct": 3
   },
   {
     "id": "tst-x-6-q035",
@@ -2628,42 +2592,6 @@
     "correct": 0
   },
   {
-    "id": "tst-x-6-q004",
-    "lectureId": "tst-x-6",
-    "text": "Stensen's duct is the duct of the:",
-    "options": [
-      "Parotid gland",
-      "Submandibular gland",
-      "Sublingual gland",
-      "Lacrimal gland"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "tst-x-6-q036",
-    "lectureId": "tst-x-6",
-    "text": "Stensen's duct is about ___ long and opens opposite the ___:",
-    "options": [
-      "1 cm, lower incisor",
-      "3 cm, first lower premolar",
-      "5 cm, second upper molar",
-      "10 cm, upper canine"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "tst-x-6-q007",
-    "lectureId": "tst-x-6",
-    "text": "Wharton's duct drains the:",
-    "options": [
-      "Parotid gland",
-      "Submandibular gland",
-      "Sublingual gland",
-      "Lacrimal gland"
-    ],
-    "correct": 1
-  },
-  {
     "id": "tst-x-6-q009",
     "lectureId": "tst-x-6",
     "text": "Which salivary gland contains less fat than the parotid gland?",
@@ -2674,54 +2602,6 @@
       "Pituitary gland"
     ],
     "correct": 1
-  },
-  {
-    "id": "tst-x-6-q010",
-    "lectureId": "tst-x-6",
-    "text": "The sublingual gland lies on the superior surface of the:",
-    "options": [
-      "Mylohyoid muscle",
-      "Masseter muscle",
-      "Temporalis muscle",
-      "Sternocleidomastoid muscle"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "tst-x-6-q011",
-    "lectureId": "tst-x-6",
-    "text": "The ducts of the sublingual gland are called:",
-    "options": [
-      "Stensen's ducts",
-      "Wharton's ducts",
-      "Bartholin's ducts",
-      "Cystic ducts"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "tst-x-6-q037",
-    "lectureId": "tst-x-6",
-    "text": "There are about ___ minor salivary glands, and they contribute about ___ of the total saliva:",
-    "options": [
-      "45, 50%",
-      "150, 75%",
-      "450, 10%",
-      "1000, 90%"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "tst-x-6-q015",
-    "lectureId": "tst-x-6",
-    "text": "What are the most common clinical indications for salivary gland imaging?",
-    "options": [
-      "Pain and swelling",
-      "Hearing loss",
-      "Visual loss",
-      "Chest pain"
-    ],
-    "correct": 0
   },
   {
     "id": "tst-x-6-q038",
@@ -2736,42 +2616,6 @@
     "correct": 0
   },
   {
-    "id": "tst-x-6-q016",
-    "lectureId": "tst-x-6",
-    "text": "Which film is used to detect intraductal salivary stones?",
-    "options": [
-      "Occlusal film",
-      "Chest film",
-      "Skull AP film",
-      "Abdominal film"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "tst-x-6-q018",
-    "lectureId": "tst-x-6",
-    "text": "Which technique is the gold standard for studying the ductal morphology of salivary glands?",
-    "options": [
-      "CT",
-      "Sialography",
-      "Ultrasound",
-      "Radionuclide imaging"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-6-q019",
-    "lectureId": "tst-x-6",
-    "text": "What is the main indication of sialography?",
-    "options": [
-      "Chronic sialadenitis unrelated to sialolithiasis",
-      "Acute brain hemorrhage",
-      "Kidney stones",
-      "Lung cancer"
-    ],
-    "correct": 0
-  },
-  {
     "id": "tst-x-6-q039",
     "lectureId": "tst-x-6",
     "text": "Sialography is most commonly performed on which salivary gland?",
@@ -2780,18 +2624,6 @@
       "Parotid gland",
       "Minor salivary glands",
       "Lacrimal gland"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-6-q040",
-    "lectureId": "tst-x-6",
-    "text": "In sialography, water-soluble iodinated contrast is injected into the:",
-    "options": [
-      "Vein of the arm",
-      "Ductal system through the duct opening",
-      "Gland tissue directly by a needle",
-      "Subarachnoid space"
     ],
     "correct": 1
   },
@@ -2818,18 +2650,6 @@
       "Stop saliva production"
     ],
     "correct": 2
-  },
-  {
-    "id": "tst-x-6-q043",
-    "lectureId": "tst-x-6",
-    "text": "Which of the following is a contraindication for sialography because it can worsen the infection?",
-    "options": [
-      "Acute sialadenitis",
-      "Chronic sialadenitis",
-      "Sialolithiasis",
-      "Ductal stricture"
-    ],
-    "correct": 0
   },
   {
     "id": "tst-x-6-q044",
@@ -2868,30 +2688,6 @@
     "correct": 1
   },
   {
-    "id": "tst-x-6-q020",
-    "lectureId": "tst-x-6",
-    "text": "High-resolution ultrasonography (HRUS) can detect salivary stones larger than:",
-    "options": [
-      "0.2 mm",
-      "2 mm",
-      "10 mm",
-      "20 mm"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-6-q047",
-    "lectureId": "tst-x-6",
-    "text": "What is the first imaging investigation for salivary gland disease (swelling)?",
-    "options": [
-      "HRUS",
-      "PET",
-      "Angiography",
-      "Skull X-ray"
-    ],
-    "correct": 0
-  },
-  {
     "id": "tst-x-6-q021",
     "lectureId": "tst-x-6",
     "text": "HRUS of the salivary glands is useful for:",
@@ -2904,42 +2700,6 @@
     "correct": 3
   },
   {
-    "id": "tst-x-6-q022",
-    "lectureId": "tst-x-6",
-    "text": "Which is a disadvantage of HRUS of the salivary glands?",
-    "options": [
-      "It uses ionizing radiation",
-      "It is operator dependent",
-      "It is expensive",
-      "It is invasive"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-6-q024",
-    "lectureId": "tst-x-6",
-    "text": "Which examination is usually enough for sialolithiasis?",
-    "options": [
-      "PET scan",
-      "Contrast MRI",
-      "Noncontrast CT",
-      "Radionuclide imaging"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "tst-x-6-q025",
-    "lectureId": "tst-x-6",
-    "text": "Which modality is best for detecting salivary calculi and osseous lesions?",
-    "options": [
-      "MRI",
-      "Ultrasound",
-      "CT",
-      "Radionuclide imaging"
-    ],
-    "correct": 2
-  },
-  {
     "id": "tst-x-6-q048",
     "lectureId": "tst-x-6",
     "text": "Which structure cannot be evaluated optimally by either CT or MRI?",
@@ -2950,42 +2710,6 @@
       "Tumor extent"
     ],
     "correct": 2
-  },
-  {
-    "id": "tst-x-6-q026",
-    "lectureId": "tst-x-6",
-    "text": "Which MRI techniques help differentiate benign from malignant salivary tumors?",
-    "options": [
-      "T1 only",
-      "DW and Gd-MRI",
-      "Localizer images",
-      "Plain radiography"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-6-q027",
-    "lectureId": "tst-x-6",
-    "text": "Radionuclide imaging is useful preoperatively to determine if the gland is:",
-    "options": [
-      "Calcified",
-      "Functional",
-      "Enlarged",
-      "Infected"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-6-q028",
-    "lectureId": "tst-x-6",
-    "text": "Radionuclide imaging is particularly useful for:",
-    "options": [
-      "Hepatoma",
-      "Warthin tumor",
-      "Meningioma",
-      "Glioma"
-    ],
-    "correct": 1
   },
   {
     "id": "tst-x-6-q049",
@@ -3012,18 +2736,6 @@
     "correct": 2
   },
   {
-    "id": "tst-x-6-q029",
-    "lectureId": "tst-x-6",
-    "text": "Salivary gland stones are mostly composed of:",
-    "options": [
-      "Iron",
-      "Calcium",
-      "Cholesterol",
-      "Uric acid"
-    ],
-    "correct": 1
-  },
-  {
     "id": "tst-x-6-q051",
     "lectureId": "tst-x-6",
     "text": "Salivary stones are most common in the:",
@@ -3046,30 +2758,6 @@
       "All of the above"
     ],
     "correct": 3
-  },
-  {
-    "id": "tst-x-6-q031",
-    "lectureId": "tst-x-6",
-    "text": "Sialadenitis means:",
-    "options": [
-      "Salivary gland tumor",
-      "Salivary gland stones",
-      "Inflammation and enlargement of salivary glands",
-      "Absence of saliva"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "tst-x-7-q001",
-    "lectureId": "tst-x-7",
-    "text": "Mammography is an imaging technique that uses:",
-    "options": [
-      "Low-dose X-rays",
-      "High-frequency sound waves",
-      "Strong magnetic fields",
-      "Radioactive tracers"
-    ],
-    "correct": 0
   },
   {
     "id": "tst-x-7-q003",
@@ -3096,54 +2784,6 @@
     "correct": 2
   },
   {
-    "id": "tst-x-7-q005",
-    "lectureId": "tst-x-7",
-    "text": "The nipple is a small projection containing:",
-    "options": [
-      "Duct openings of secretory glands",
-      "Lymph nodes",
-      "Pectoral muscle fibers",
-      "Fat lobules only"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "tst-x-7-q006",
-    "lectureId": "tst-x-7",
-    "text": "The pigmented area surrounding the nipple is called the:",
-    "options": [
-      "Areola",
-      "Retromammary space",
-      "Inframammary crease",
-      "Axillary tail"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "tst-x-7-q007",
-    "lectureId": "tst-x-7",
-    "text": "The inframammary crease is at the level of the:",
-    "options": [
-      "Second rib",
-      "Fourth rib",
-      "Sixth rib",
-      "Tenth rib"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "tst-x-7-q008",
-    "lectureId": "tst-x-7",
-    "text": "Which space must be demonstrated on at least one projection in mammography?",
-    "options": [
-      "Subarachnoid space",
-      "Pleural space",
-      "Retromammary space",
-      "Epidural space"
-    ],
-    "correct": 2
-  },
-  {
     "id": "tst-x-7-q027",
     "lectureId": "tst-x-7",
     "text": "The nipple should be demonstrated in profile on:",
@@ -3152,18 +2792,6 @@
       "At least one view",
       "The MLO view only",
       "The ML view only"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-7-q009",
-    "lectureId": "tst-x-7",
-    "text": "The central portion of the breast is mainly composed of:",
-    "options": [
-      "Adipose tissue",
-      "Glandular tissue",
-      "Muscle tissue",
-      "Bone"
     ],
     "correct": 1
   },
@@ -3180,18 +2808,6 @@
     "correct": 0
   },
   {
-    "id": "tst-x-7-q010",
-    "lectureId": "tst-x-7",
-    "text": "In the quadrant system of breast localization, the center is the:",
-    "options": [
-      "Nipple",
-      "Areola",
-      "Sternum",
-      "Axilla"
-    ],
-    "correct": 0
-  },
-  {
     "id": "tst-x-7-q029",
     "lectureId": "tst-x-7",
     "text": "An intramammary lymph node is most commonly located in the:",
@@ -3200,18 +2816,6 @@
       "Upper outer quadrant",
       "Lower inner quadrant",
       "Lower outer quadrant"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-7-q011",
-    "lectureId": "tst-x-7",
-    "text": "Which breast type is common in pregnant or lactating females?",
-    "options": [
-      "Fibro-fatty",
-      "Fibro-glandular",
-      "Fatty",
-      "Male breast"
     ],
     "correct": 1
   },
@@ -3226,42 +2830,6 @@
       "Calcified"
     ],
     "correct": 0
-  },
-  {
-    "id": "tst-x-7-q012",
-    "lectureId": "tst-x-7",
-    "text": "Which breast type is common in the age group 30 to 50 years and in young women with three or more pregnancies?",
-    "options": [
-      "Fibro-glandular",
-      "Fibro-fatty",
-      "Fatty",
-      "Dense"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-7-q013",
-    "lectureId": "tst-x-7",
-    "text": "Fibro-fatty breast is composed of:",
-    "options": [
-      "Very little fat",
-      "50% fat and 50% fibro-glandular tissue",
-      "Fat only",
-      "Glandular tissue only"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-7-q014",
-    "lectureId": "tst-x-7",
-    "text": "Which breast type has minimal radiographic density and is common in postmenopausal women?",
-    "options": [
-      "Fibro-glandular",
-      "Fibro-fatty",
-      "Fatty",
-      "Dense"
-    ],
-    "correct": 2
   },
   {
     "id": "tst-x-7-q031",
@@ -3298,90 +2866,6 @@
       "Lowering the radiation dose"
     ],
     "correct": 0
-  },
-  {
-    "id": "tst-x-7-q034",
-    "lectureId": "tst-x-7",
-    "text": "A mass with clustered calcifications and irregular margins suggests:",
-    "options": [
-      "Fibroadenoma",
-      "Cyst",
-      "Breast carcinoma",
-      "Fibrocystic disease"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "tst-x-7-q016",
-    "lectureId": "tst-x-7",
-    "text": "Which breast lesion appears as a tumor with smooth, well-defined margins?",
-    "options": [
-      "Breast carcinoma",
-      "Fibroadenoma",
-      "Paget's disease",
-      "Fibrocystic disease"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-7-q017",
-    "lectureId": "tst-x-7",
-    "text": "Which examination is added to mammography to differentiate solid masses from fluid-filled cysts?",
-    "options": [
-      "Chest X-ray",
-      "CT scan",
-      "Sonogram",
-      "PET scan"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "tst-x-7-q018",
-    "lectureId": "tst-x-7",
-    "text": "Multiple fibrous cysts seen as high-density areas throughout the breasts indicate:",
-    "options": [
-      "Fibroadenoma",
-      "Paget's disease",
-      "Fibrocystic disease",
-      "Breast carcinoma"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "tst-x-7-q019",
-    "lectureId": "tst-x-7",
-    "text": "Breast compression in mammography results in:",
-    "options": [
-      "Reduced radiation dose",
-      "Reduced scatter",
-      "Reduced movement unsharpness",
-      "All of the above"
-    ],
-    "correct": 3
-  },
-  {
-    "id": "tst-x-7-q020",
-    "lectureId": "tst-x-7",
-    "text": "What kV range is used in mammography?",
-    "options": [
-      "20-45 kV",
-      "60-80 kV",
-      "90-110 kV",
-      "120-150 kV"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "tst-x-7-q035",
-    "lectureId": "tst-x-7",
-    "text": "On the day of mammography, the patient should avoid deodorant and powder because they:",
-    "options": [
-      "Increase the radiation dose",
-      "Can appear as spots on the image",
-      "Cause contrast allergy",
-      "Damage the paddle"
-    ],
-    "correct": 1
   },
   {
     "id": "tst-x-7-q036",
@@ -3432,18 +2916,6 @@
     "correct": 1
   },
   {
-    "id": "tst-x-7-q021",
-    "lectureId": "tst-x-7",
-    "text": "Mammography films are:",
-    "options": [
-      "Double emulsion",
-      "Single emulsion",
-      "Non-screen",
-      "Polaroid"
-    ],
-    "correct": 1
-  },
-  {
     "id": "tst-x-7-q022",
     "lectureId": "tst-x-7",
     "text": "The newest film-screen combination reduces the radiation dose by:",
@@ -3466,42 +2938,6 @@
       "Breast MRI"
     ],
     "correct": 2
-  },
-  {
-    "id": "tst-x-7-q041",
-    "lectureId": "tst-x-7",
-    "text": "What are the two standard routine projections in mammography?",
-    "options": [
-      "ML and XCCL",
-      "CC and MLO",
-      "AP and lateral",
-      "PA and oblique"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "tst-x-7-q023",
-    "lectureId": "tst-x-7",
-    "text": "The craniocaudal (CC) projection is obtained with:",
-    "options": [
-      "A tube angled 90° laterally",
-      "A horizontal X-ray beam",
-      "A vertical X-ray beam",
-      "No X-ray beam"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "tst-x-7-q024",
-    "lectureId": "tst-x-7",
-    "text": "The craniocaudal (CC) projection demonstrates the:",
-    "options": [
-      "Subareolar portion",
-      "Medial portion",
-      "Lateral portion",
-      "All of the above"
-    ],
-    "correct": 3
   },
   {
     "id": "tst-x-7-q042",
@@ -3538,29 +2974,5 @@
       "Cleavage view"
     ],
     "correct": 0
-  },
-  {
-    "id": "tst-x-7-q025",
-    "lectureId": "tst-x-7",
-    "text": "In the MLO projection, the tube is usually angled at:",
-    "options": [
-      "10°",
-      "20°",
-      "45°",
-      "90°"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "tst-x-7-q026",
-    "lectureId": "tst-x-7",
-    "text": "Which projection demonstrates more breast tissue than any other projection?",
-    "options": [
-      "CC",
-      "MLO",
-      "ML",
-      "XCCL"
-    ],
-    "correct": 1
   }
 ]
