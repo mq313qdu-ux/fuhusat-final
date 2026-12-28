@@ -52,20 +52,20 @@ async function open(query, store, voices, contentMode = 'fixture') {
   return { w, $, $$, key, keyup, click, act, counter, storeDump, state, sleep };
 }
 
-const vis = (p) => p.$$('.lecture-card').filter((x) => !x.closest('.gate-off')).map((x) => x.dataset.id.slice(0, 5));
-const enter = async (p) => { p.click(p.$('.gate-btn')); p.click(p.$('.dlg [data-id="yes"]')); await sleep(40); };
+const vis = (p) => p.$$('.lecture-card').filter((x) => !x.closest('.gate-off,.gate')).map((x) => x.dataset.id.slice(0, 5));
+const enter = async (p) => { p.click(p.$('.gate-btn')); p.click(p.$('.dlg [data-id="yes"]')); await sleep(500); };
 const M = Array(7).fill('tst-m'), X = Array(7).fill('tst-x');
 (async () => {
-  await t('home shows the main lectures and a door; no and close stay there', async () => {
-    const p = await open('', null, null, 'production'); assert.deepStrictEqual(vis(p), M);
+  await t('home shows the main lectures, the others blurred behind the card; no and close stay there', async () => {
+    const p = await open('', null, null, 'production'); assert.deepStrictEqual(vis(p), M); assert.ok(p.$('.gate .lecture-grid').hasAttribute('inert')); assert.strictEqual(p.$$('.gate .lecture-card').length, 7);
     for (const s of ['[data-id="no"]', '[data-x]']) { p.click(p.$('.gate-btn')); p.click(p.$('.dlg ' + s)); await sleep(10); assert.ok(p.$('.gate') && !p.$('.dlg')); assert.deepStrictEqual(vis(p), M); }
     p.w.location.hash = '#/extra'; await sleep(40); assert.strictEqual(p.w.location.hash, '#/'); assert.deepStrictEqual(vis(p), M); assert.deepStrictEqual(p.w.__errors, []);
   });
-  await t('yes opens the page of the additional questions only; back returns; asked once', async () => {
+  await t('yes opens the page of the additional questions only; back returns; the window asks every time', async () => {
     const p = await open('', null, null, 'production'); await enter(p); assert.strictEqual(p.w.location.hash, '#/extra'); assert.deepStrictEqual(vis(p), X); assert.ok(p.$('.stats-strip.gate-off'));
     p.w.location.hash = p.$('.extra-bar a').getAttribute('href'); await sleep(40); assert.deepStrictEqual(vis(p), M);
-    p.click(p.$('.gate-btn')); await sleep(40); assert.ok(!p.$('.dlg')); assert.deepStrictEqual(vis(p), X);
-    const q = await open('', p.storeDump(), null, 'production'); q.click(q.$('.gate-btn')); await sleep(40); assert.deepStrictEqual(vis(q), X); assert.deepStrictEqual(p.w.__errors, []);
+    await enter(p); assert.deepStrictEqual(vis(p), X);
+    const q = await open('', p.storeDump(), null, 'production'); q.w.location.hash = '#/extra'; await sleep(40); assert.deepStrictEqual(vis(q), X); assert.deepStrictEqual(p.w.__errors, []);
   });
   await t('leaving a quiz returns to the page it belongs to', async () => {
     const p = await open('', null, null, 'production'); await enter(p); const start = async (id) => { p.click(p.$(`.lecture-card[data-id="${id}"]`)); await sleep(40); assert.strictEqual(p.w.QDU.Quiz.active().lectureId, id); };
