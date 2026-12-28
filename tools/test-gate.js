@@ -52,20 +52,33 @@ async function open(query, store, voices, contentMode = 'fixture') {
   return { w, $, $$, key, keyup, click, act, counter, storeDump, state, sleep };
 }
 
+const vis = (p) => p.$$('.lecture-card').filter((x) => !x.closest('.gate-off')).map((x) => x.dataset.id.slice(0, 5));
+const enter = async (p) => { p.click(p.$('.gate-btn')); p.click(p.$('.dlg [data-id="yes"]')); await sleep(40); };
+const M = Array(7).fill('tst-m'), X = Array(7).fill('tst-x');
 (async () => {
-  await t('the additional section is closed, the main one is open', async () => {
-    const p = await open('', null, null, 'production'); assert.ok(p.$('.gate .gate-card')); const g = p.$('.gate .lecture-grid');
-    assert.ok(g.hasAttribute('inert')); assert.strictEqual(g.querySelectorAll('.lecture-card').length, 7); assert.ok(!p.$('.lecture-grid').hasAttribute('inert')); assert.deepStrictEqual(p.w.__errors, []);
+  await t('home shows the main lectures and a door; no and close stay there', async () => {
+    const p = await open('', null, null, 'production'); assert.deepStrictEqual(vis(p), M);
+    for (const s of ['[data-id="no"]', '[data-x]']) { p.click(p.$('.gate-btn')); p.click(p.$('.dlg ' + s)); await sleep(10); assert.ok(p.$('.gate') && !p.$('.dlg')); assert.deepStrictEqual(vis(p), M); }
+    p.w.location.hash = '#/extra'; await sleep(40); assert.strictEqual(p.w.location.hash, '#/'); assert.deepStrictEqual(vis(p), M); assert.deepStrictEqual(p.w.__errors, []);
   });
-  await t('no and close keep it closed; yes opens it and is remembered', async () => {
-    const p = await open('', null, null, 'production');
-    for (const s of ['[data-id="no"]', '[data-x]']) { p.click(p.$('.gate-btn')); p.click(p.$('.dlg ' + s)); await sleep(10); assert.ok(p.$('.gate') && !p.$('.dlg')); }
-    p.click(p.$('.gate-btn')); p.click(p.$('.dlg [data-id="yes"]')); await sleep(500); assert.ok(!p.$('.gate')); assert.ok(!p.$('[inert]'));
-    p.click(p.$$('.lecture-card')[1]); await sleep(20); assert.ok(p.$('.quiz-container')); p.act('qExit'); await sleep(20); assert.ok(p.$('.lecture-card') && !p.$('.gate'));
-    const q = await open('', p.storeDump(), null, 'production'); assert.ok(!q.$('.gate')); assert.deepStrictEqual(p.w.__errors, []);
+  await t('yes opens the page of the additional questions only; back returns; asked once', async () => {
+    const p = await open('', null, null, 'production'); await enter(p); assert.strictEqual(p.w.location.hash, '#/extra'); assert.deepStrictEqual(vis(p), X); assert.ok(p.$('.stats-strip.gate-off'));
+    p.w.location.hash = p.$('.extra-bar a').getAttribute('href'); await sleep(40); assert.deepStrictEqual(vis(p), M);
+    p.click(p.$('.gate-btn')); await sleep(40); assert.ok(!p.$('.dlg')); assert.deepStrictEqual(vis(p), X);
+    const q = await open('', p.storeDump(), null, 'production'); q.click(q.$('.gate-btn')); await sleep(40); assert.deepStrictEqual(vis(q), X); assert.deepStrictEqual(p.w.__errors, []);
   });
-  await t('the gate returns after visiting another page while closed', async () => {
-    const p = await open('', null, null, 'production'); p.w.location.hash = '#/history'; await sleep(30); assert.ok(!p.$('.gate')); p.w.location.hash = '#/'; await sleep(30); assert.strictEqual(p.$$('.gate').length, 1);
+  await t('leaving a quiz returns to the page it belongs to', async () => {
+    const p = await open('', null, null, 'production'); await enter(p); const start = async (id) => { p.click(p.$(`.lecture-card[data-id="${id}"]`)); await sleep(40); assert.strictEqual(p.w.QDU.Quiz.active().lectureId, id); };
+    await start('tst-x-2'); assert.ok(p.w.QDU.Quiz.active().title.includes('إضافية')); p.act('qExit'); await sleep(40); assert.deepStrictEqual(vis(p), X); assert.strictEqual(p.w.location.hash, '#/extra');
+    p.w.location.hash = '#/'; await sleep(40); assert.deepStrictEqual(vis(p), M); await start('tst-m-2'); p.act('qExit'); await sleep(40); assert.deepStrictEqual(vis(p), M);
+  });
+  await t('the home button of the results returns to the page of the quiz', async () => {
+    for (const [id, to] of [['tst-x-1', '#/extra'], ['tst-m-1', '#/']]) {
+      const p = await open('', null, null, 'production'); await enter(p); const { core, App } = p.w.QDU, ids = App.content.byLecture.get(id).map((q) => q.id), s = core.newSession(App.content, 'lecture', id, ids, Date.now(), 'x'); App.state.sessions[s.id] = s;
+      for (const q of ids) core.recordAnswer(App.state, App.content, s, q, App.content.qById.get(q).correct, Date.now());
+      const r = core.finalizeSession(App.state, App.content, s, Date.now()); p.w.location.hash = '#/results/' + r.attempt.id; await sleep(40);
+      assert.ok(p.$('.rs')); assert.strictEqual(p.$$('#view a').filter((a) => a.getAttribute('href') === to).length, 1, id); assert.deepStrictEqual(p.w.__errors, []);
+    }
   });
   console.log(pass + ' passed');
 })();

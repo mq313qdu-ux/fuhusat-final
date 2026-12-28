@@ -45,7 +45,7 @@
   };
   Quiz.start = function (kind, lectureId) {
     const c = content(), s = st();
-    if (kind === 'lecture') { const l = c.lectureById.get(lectureId); return Quiz.startWith('lecture', lectureId, (c.byLecture.get(lectureId) || []).map((q) => q.id), l ? l.title : ''); }
+    if (kind === 'lecture') { const l = c.lectureById.get(lectureId); return Quiz.startWith('lecture', lectureId, (c.byLecture.get(lectureId) || []).map((q) => q.id), l ? l.fullTitle : ''); }
     if (kind === 'favorites') return Quiz.startWith('favorites', null, C.favoriteIds(s, c), 'اختبار من المفضلة');
     return Quiz.startWith('mistakes', null, C.activeMistakeIds(s, c), 'اختبار من الأخطاء');
   };

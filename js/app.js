@@ -39,7 +39,7 @@
   };
   App.modalOpen = () => !!$('#modalRoot').firstChild;
   App.go = (hash) => { if (location.hash === hash) App.render(); else location.hash = hash; };
-  App.lectureTitle = (id) => { const l = App.content.lectureById.get(id); return l ? l.title : null; };
+  App.lectureTitle = (id) => { const l = App.content.lectureById.get(id); return l ? l.fullTitle : null; };
 
   function applyTheme() {
     const dark = App.state.settings.dark, app = $('#app');
