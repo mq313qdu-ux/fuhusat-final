@@ -1584,6 +1584,18 @@
     "correct": 2
   },
   {
+    "id": "tst-x-1-q101",
+    "lectureId": "tst-x-1",
+    "text": "Which method gives an excellent structural picture without radiation but may be a problem for claustrophobic patients?",
+    "options": [
+      "CT scan",
+      "PET scan",
+      "MRI",
+      "X-ray"
+    ],
+    "correct": 2
+  },
+  {
     "id": "tst-x-1-q016",
     "lectureId": "tst-x-1",
     "text": "Which techniques allow investigation of brain structures?",
@@ -1596,6 +1608,18 @@
     "correct": 2
   },
   {
+    "id": "tst-x-1-q102",
+    "lectureId": "tst-x-1",
+    "text": "Which techniques allow investigation of an active brain?",
+    "options": [
+      "fMRI",
+      "EEG",
+      "PET",
+      "All of the above"
+    ],
+    "correct": 3
+  },
+  {
     "id": "tst-x-1-q008",
     "lectureId": "tst-x-1",
     "text": "The radioactive tracer used in a PET scan attaches to which substance in the blood?",
@@ -1604,6 +1628,18 @@
       "Glucose",
       "Calcium",
       "Iodine"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-1-q103",
+    "lectureId": "tst-x-1",
+    "text": "Which of the following does NOT measure metabolic activity of the brain?",
+    "options": [
+      "PET scan",
+      "CT scan",
+      "fMRI",
+      "NIRS"
     ],
     "correct": 1
   },
@@ -1676,6 +1712,18 @@
       "MRI",
       "CT",
       "Myelography"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "tst-x-2-q101",
+    "lectureId": "tst-x-2",
+    "text": "Which imaging modality is preferred for intracranial pathology in an unstable patient?",
+    "options": [
+      "MRI",
+      "PET scan",
+      "CT scan",
+      "fMRI"
     ],
     "correct": 2
   },
@@ -1896,6 +1944,18 @@
     "correct": 1
   },
   {
+    "id": "tst-x-2-q102",
+    "lectureId": "tst-x-2",
+    "text": "What is the typical shape of an epidural hematoma on CT?",
+    "options": [
+      "Biconvex (lens-shaped)",
+      "Crescentic",
+      "Linear",
+      "Ring-shaped"
+    ],
+    "correct": 0
+  },
+  {
     "id": "tst-x-2-q035",
     "lectureId": "tst-x-2",
     "text": "A skull fracture is most often associated with which hemorrhage?",
@@ -2016,6 +2076,18 @@
     "correct": 1
   },
   {
+    "id": "tst-x-3-q101",
+    "lectureId": "tst-x-3",
+    "text": "Which MRI sequence is particularly useful for detecting acute infarction?",
+    "options": [
+      "T1 only",
+      "DWI",
+      "FLAIR only",
+      "Plain radiography"
+    ],
+    "correct": 1
+  },
+  {
     "id": "tst-x-3-q014",
     "lectureId": "tst-x-3",
     "text": "What is the recommended dose of gadolinium in brain MRI?",
@@ -2028,6 +2100,18 @@
     "correct": 1
   },
   {
+    "id": "tst-x-3-q102",
+    "lectureId": "tst-x-3",
+    "text": "Gadolinium contrast enhancement is primarily evaluated on:",
+    "options": [
+      "T2-weighted images",
+      "FLAIR images",
+      "T1-weighted images",
+      "DWI images"
+    ],
+    "correct": 2
+  },
+  {
     "id": "tst-x-3-q016",
     "lectureId": "tst-x-3",
     "text": "On T1-weighted MRI, most pathologies appear:",
@@ -2036,6 +2120,18 @@
       "Dark",
       "Identical to fat",
       "Invisible"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-3-q103",
+    "lectureId": "tst-x-3",
+    "text": "Better pathological details are seen on:",
+    "options": [
+      "T1 brain MRI",
+      "T2 brain MRI",
+      "CT bone window",
+      "Localizer images"
     ],
     "correct": 1
   },
@@ -2064,6 +2160,18 @@
     "correct": 2
   },
   {
+    "id": "tst-x-3-q104",
+    "lectureId": "tst-x-3",
+    "text": "Which MRI sequence suppresses the CSF signal?",
+    "options": [
+      "T1",
+      "DWI",
+      "FLAIR",
+      "X-ray"
+    ],
+    "correct": 2
+  },
+  {
     "id": "tst-x-3-q020",
     "lectureId": "tst-x-3",
     "text": "On a T1-weighted MRI, CSF appears:",
@@ -2086,6 +2194,18 @@
       "White on both T1 and T2"
     ],
     "correct": 0
+  },
+  {
+    "id": "tst-x-3-q105",
+    "lectureId": "tst-x-3",
+    "text": "On MRI, bone (cortical bone) appears:",
+    "options": [
+      "Bright",
+      "Dark",
+      "Gray",
+      "White"
+    ],
+    "correct": 1
   },
   {
     "id": "tst-x-4-q003",
@@ -2266,6 +2386,42 @@
       "EEG"
     ],
     "correct": 1
+  },
+  {
+    "id": "tst-x-4-q101",
+    "lectureId": "tst-x-4",
+    "text": "When cauda equina syndrome is suspected, which imaging test confirms or excludes the diagnosis?",
+    "options": [
+      "X-ray spine",
+      "MRI spine",
+      "CT spine",
+      "PET-CT"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-4-q102",
+    "lectureId": "tst-x-4",
+    "text": "Which method can evaluate joints in high resolution?",
+    "options": [
+      "CT",
+      "MRI",
+      "fMRI",
+      "MEG"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-x-4-q103",
+    "lectureId": "tst-x-4",
+    "text": "Most MRI examinations of the spine are performed using a:",
+    "options": [
+      "Body coil only",
+      "Head coil",
+      "Surface (local) coil",
+      "No coil"
+    ],
+    "correct": 2
   },
   {
     "id": "tst-x-5-q001",

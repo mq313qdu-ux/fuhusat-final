@@ -17,7 +17,7 @@
   // dialog({icon,title,name,text,done,total,time,buttons:[{id,label,cls,icon}]}) -> Promise<id|null>
   const D = (d) => `<svg class="ri" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
   const DI = { door: D('<path d="M13 4H6.500A1.500 1.500 0 0 0 5 5.500v13A1.500 1.500 0 0 0 6.500 20H13M10.500 12H20M16.500 8l4 4-4 4"/>'), play: D('<path fill="currentColor" d="M8 5.500v13l10.500-6.500z"/>'), save: D('<path d="M7 4h10a1.500 1.500 0 0 1 1.500 1.500V20L12 16l-6.500 4V5.500A1.500 1.500 0 0 1 7 4z"/>'),
-    again: D('<path d="M4 12a8 8 0 0 1 13.700-5.600L20 8.500M20 4v4.500h-4.500M20 12a8 8 0 0 1-13.700 5.600L4 15.500M4 20v-4.500h4.500"/>'), bin: D('<path d="M5 7h14M9.500 7V4.500h5V7M7 7l1 13h8l1-13M10.500 11v5M13.500 11v5"/>'), x: D('<path d="M6.500 6.500l11 11M17.500 6.500l-11 11"/>') };
+    again: D('<path d="M4 12a8 8 0 0 1 13.700-5.600L20 8.500M20 4v4.500h-4.500M20 12a8 8 0 0 1-13.700 5.600L4 15.500M4 20v-4.500h4.500"/>'), bin: D('<path d="M5 7h14M9.500 7V4.500h5V7M7 7l1 13h8l1-13M10.500 11v5M13.500 11v5"/>'), book: D('<path d="M12 6.500C10 5 7 4.500 3.500 4.500v13.500c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/>'), x: D('<path d="M6.500 6.500l11 11M17.500 6.500l-11 11"/>') };
   App.dialog = function (o) {
     return new Promise((resolve) => {
       const root = $('#modalRoot'), back = document.activeElement, dark = $('#app').classList.contains('dark-mode');
