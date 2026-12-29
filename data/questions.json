@@ -2208,6 +2208,18 @@
     "correct": 1
   },
   {
+    "id": "tst-x-3-q106",
+    "lectureId": "tst-x-3",
+    "text": "What is the most common patient position for an MRI brain scan?",
+    "options": [
+      "Prone",
+      "Supine",
+      "Lateral decubitus",
+      "Sitting"
+    ],
+    "correct": 1
+  },
+  {
     "id": "tst-x-4-q003",
     "lectureId": "tst-x-4",
     "text": "The intervertebral discs are pads of:",
