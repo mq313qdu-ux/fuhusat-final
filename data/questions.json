@@ -557,7 +557,7 @@
     "text": "What is the most common patient position for an MRI brain scan?",
     "options": [
       "Prone",
-      "Supine",
+      "Supine, head first",
       "Lateral decubitus",
       "Sitting"
     ],
@@ -596,6 +596,18 @@
       "Free water suppression",
       "Bone suppression",
       "Blood suppression"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "tst-d-q147",
+    "lectureId": "tst-m-3",
+    "text": "What is the most common patient position for an MRI brain scan?",
+    "options": [
+      "Prone",
+      "Supine",
+      "Lateral decubitus",
+      "Sitting"
     ],
     "correct": 1
   },
