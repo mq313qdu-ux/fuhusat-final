@@ -3142,5 +3142,17 @@
       "Cleavage view"
     ],
     "correct": 0
+  },
+  {
+    "id": "tst-x-7-q101",
+    "lectureId": "tst-x-7",
+    "text": "In the MLO projection, drooping of the breast results from:",
+    "options": [
+      "Too much compression of the anterior breast",
+      "Using a high kV",
+      "Too little compression of the anterior breast",
+      "A vertical X-ray beam"
+    ],
+    "correct": 2
   }
 ]
