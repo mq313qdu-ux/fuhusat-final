@@ -1272,6 +1272,18 @@
     "correct": 2
   },
   {
+    "id": "tst-d-q148",
+    "lectureId": "tst-m-6",
+    "text": "Which type of CT is especially better than MRI for detecting calcification/calculi in the salivary glands?",
+    "options": [
+      "CT angiography",
+      "CT myelography",
+      "Cone-beam CT",
+      "CT perfusion"
+    ],
+    "correct": 2
+  },
+  {
     "id": "tst-d-q123",
     "lectureId": "tst-m-7",
     "text": "Mammography is an imaging technique that uses:",
